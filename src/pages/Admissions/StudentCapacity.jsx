@@ -4,23 +4,23 @@ import "./StudentCapacity.css";
 const StudentCapacity = () => {
   const [displayedText, setDisplayedText] = useState("");
   const [isTypingComplete, setIsTypingComplete] = useState(false);
-const pdfUrl = "/pdf/student-capacity.pdf";
+  const pdfUrl = "/pdf/student-capacity.pdf";
   const fullText = "Student Capacity";
 
   useEffect(() => {
-      const chars = fullText.split("");
-      let index = 0;
-      const typingInterval = setInterval(() => {
-        if (index < chars.length) {
-          setDisplayedText(chars.slice(0, index + 1).join(""));
-          index++;
-        } else {
-          clearInterval(typingInterval);
-          setIsTypingComplete(true);
-        }
-      }, 150);
-      return () => clearInterval(typingInterval);
-    }, []);
+    const chars = fullText.split("");
+    let index = 0;
+    const typingInterval = setInterval(() => {
+      if (index < chars.length) {
+        setDisplayedText(chars.slice(0, index + 1).join(""));
+        index++;
+      } else {
+        clearInterval(typingInterval);
+        setIsTypingComplete(true);
+      }
+    }, 150);
+    return () => clearInterval(typingInterval);
+  }, []);
 
   const studentData = [
     { class: "BAL VATIKA 1 (PRE-SCHOOL)", totalSections: 1, maxIntake: 40, girls: 4, boys: 0, transGender: 0, totalStudents: 4, cwsn: 0 },
@@ -39,12 +39,14 @@ const pdfUrl = "/pdf/student-capacity.pdf";
     { class: "11", totalSections: 0, maxIntake: 0, girls: 0, boys: 0, transGender: 0, totalStudents: 0, cwsn: 0 },
     { class: "12", totalSections: 0, maxIntake: 0, girls: 0, boys: 0, transGender: 0, totalStudents: 0, cwsn: 0 },
   ];
-const handleDownload = () => {
+
+  const handleDownload = () => {
     const link = document.createElement("a");
     link.href = pdfUrl;
     link.download = "student-capacity.pdf";
     link.click();
   };
+
   return (
     <>
       {/* ===== Page Banner ===== */}
@@ -98,7 +100,7 @@ const handleDownload = () => {
                 <span className="listofbook-contact-text">Download</span>
               </button>
             </div>
-            <div className="table-responsive">
+            <div className="table-wrapper">
               <table className="student-table">
                 <thead>
                   <tr>

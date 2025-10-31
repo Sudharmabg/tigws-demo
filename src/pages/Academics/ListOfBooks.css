@@ -32,13 +32,11 @@
 }
 
 .session-title {
-  color:  rgb(0, 24, 69);
+  color: #C3AB6B;
   font-size: 24px;
   margin-bottom: 20px;
   font-weight: 600;
   text-align: center;
-  padding-left: 400px;
-
 }
 
 .class-section {
@@ -54,10 +52,18 @@
   font-size: 1.3rem;
 }
 
+/* Table Wrapper for Mobile Scroll */
+.table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 15px;
+}
+
 .book-table {
   width: 100%;
   border-collapse: collapse;
-  margin: 10px auto 0;
+  margin: 0;
+  min-width: 600px;
 }
 
 .book-table th,
@@ -66,11 +72,15 @@
   padding: 10px;
   text-align: left;
   vertical-align: top;
-  color:#000;
+  color: #000;
 }
 
 .book-table th {
   background-color: #eee;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 1;
 }
 
 .book-table ul {
@@ -80,39 +90,13 @@
 
 .book-table li {
   list-style-type: disc;
-}
-.booklisthead{
-  display:flex;
-  justify-content: space-between;
-}
-@media (max-width: 768px) {
-  .books-hero-title {
-    font-size: 2.5rem;
-  }
-  
-  .booklisthead {
-    flex-direction: column;
-    gap: 20px;
-  }
-  
-  .session-title {
-    font-size: 20px;
-  }
+  margin-bottom: 3px;
 }
 
-@media (max-width: 480px) {
-  .books-hero-title {
-    font-size: 1.8rem;
-  }
-  
-  .session-title {
-    font-size: 18px;
-  }
-  
-  .listbtn {
-    padding: 8px 20px;
-    font-size: 0.9rem;
-  }
+.booklisthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .listbtn {
@@ -135,15 +119,14 @@
   height: auto;
 }
 
-
 .listbtn.fade-in-cta {
   animation: fadeInCta 0.8s ease-in forwards, floatingCta 3s ease-in-out infinite 0.8s;
 }
 
-.listbtn i{
-    margin-right: 8px;
-
+.listbtn i {
+  margin-right: 8px;
 }
+
 @keyframes fadeInCta {
   from {
     opacity: 0;
@@ -228,5 +211,155 @@
   }
   50% {
     transform: rotate(180deg);
+  }
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .books-hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .curriculum-section {
+    padding: 40px 15px;
+  }
+  
+  .booklist {
+    padding: 20px 15px;
+    margin: 0 10px;
+  }
+  
+  .booklisthead {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    align-items: stretch;
+  }
+  
+  .session-title {
+    font-size: 20px;
+  }
+  
+  .class-heading {
+    font-size: 1.1rem;
+    padding: 12px;
+  }
+  
+  .book-table {
+    font-size: 0.85rem;
+    min-width: 650px;
+  }
+  
+  .book-table th,
+  .book-table td {
+    padding: 8px 6px;
+  }
+  
+  .book-table th:first-child,
+  .book-table td:first-child {
+    width: 60px;
+    min-width: 60px;
+  }
+  
+  .book-table th:nth-child(2),
+  .book-table td:nth-child(2) {
+    width: 120px;
+    min-width: 120px;
+  }
+  
+  .book-table ul {
+    padding-left: 15px;
+  }
+  
+  .book-table li {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 480px) {
+  .books-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .curriculum-section {
+    padding: 30px 10px;
+  }
+  
+  .booklist {
+    padding: 15px 10px;
+    margin: 0 5px;
+  }
+  
+  .session-title {
+    font-size: 18px;
+  }
+  
+  .class-heading {
+    font-size: 1rem;
+    padding: 10px;
+  }
+  
+  .listbtn {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    margin-top: 15px;
+  }
+  
+  .book-table {
+    font-size: 0.75rem;
+    min-width: 600px;
+  }
+  
+  .book-table th,
+  .book-table td {
+    padding: 6px 4px;
+  }
+  
+  .book-table th:first-child,
+  .book-table td:first-child {
+    width: 50px;
+    min-width: 50px;
+  }
+  
+  .book-table th:nth-child(2),
+  .book-table td:nth-child(2) {
+    width: 100px;
+    min-width: 100px;
+  }
+  
+  .book-table ul {
+    padding-left: 12px;
+  }
+  
+  .book-table li {
+    font-size: 0.7rem;
+    line-height: 1.3;
+    margin-bottom: 2px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+  .books-hero-title {
+    font-size: 1.5rem;
+  }
+  
+  .booklist {
+    padding: 10px 8px;
+    margin: 0 3px;
+  }
+  
+  .session-title {
+    font-size: 16px;
+  }
+  
+  .book-table {
+    font-size: 0.7rem;
+  }
+  
+  .book-table th,
+  .book-table td {
+    padding: 5px 3px;
   }
 }

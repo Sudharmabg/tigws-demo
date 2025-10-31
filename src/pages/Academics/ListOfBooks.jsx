@@ -61,7 +61,7 @@ const ListOfBooks = () => {
         { subject: "MATHEMATICS", titles: ["Maths Step BK 3", "Math Magic - 3", "Mental Calculations For You - 3"] },
         { subject: "SCIENCE", titles: ["Your Scientific Journey - 3"] },
         { subject: "VALUE EDUCATION", titles: ["Values, Ethics & Life Skills For You - 3"] },
-        { subject: "G.K", titles: ["Techno’s Know & Grow with Derek BK. 3"] },
+        { subject: "G.K", titles: ["Techno's Know & Grow with Derek BK. 3"] },
         { subject: "COMPUTER", titles: ["IT Beans BK - 3"] },
         { subject: "SOCIAL STUDIES", titles: ["Our Heritage - 3"] },
         { subject: "ART & CRAFT", titles: ["Art & Craft For You - 3"] },
@@ -127,8 +127,7 @@ const ListOfBooks = () => {
           titles: [
             "Rimjhim - 5",
             "Indradhanush Bk - 5",
-            "Vyakaran Mala - 5",
-            
+            "Vyakaran Mala - 5"
           ]
         },
         {
@@ -244,222 +243,210 @@ const ListOfBooks = () => {
         }
       ]
     },
-    
-
-{
-  class: "CLASS: VII",
-  books: [
     {
-      subject: "ENGLISH",
-      titles: [
-        "HIBISCUS Literature Reader Book - 7",
-        "HIBISCUS work Book - 7",
-        "HIBISCUS Course Book - 7",
-        "Grammar For You - 7",
-        "David Copperfield ( FOR READING SKILL)"
+      class: "CLASS: VII",
+      books: [
+        {
+          subject: "ENGLISH",
+          titles: [
+            "HIBISCUS Literature Reader Book - 7",
+            "HIBISCUS work Book - 7",
+            "HIBISCUS Course Book - 7",
+            "Grammar For You - 7",
+            "David Copperfield ( FOR READING SKILL)"
+          ]
+        },
+        {
+          subject: "MATHEMATICS",
+          titles: [
+            "Mathamatics - 7",
+            "Mathamatics - 7",
+            "Lab Manual (Together with Mathematics) For Std. VII"
+          ]
+        },
+        {
+          subject: "SCIENCE",
+          titles: [
+            "Science Around Us - 7",
+            "Science - 7",
+            "Science Lab Exploration Book - 7"
+          ]
+        },
+        {
+          subject: "G.K",
+          titles: [
+            "Techno's Know & Grow with Derek BK. 7"
+          ]
+        },
+        {
+          subject: "COMPUTER",
+          titles: [
+            "Cyber Apps BK - 7"
+          ]
+        },
+        {
+          subject: "SOCIAL STUDIES",
+          titles: [
+            "OUR HERITAGE -7",
+            "Our Past 7 - History",
+            "Our Environment - Geography",
+            "Social and Political Life 7 - Civics",
+            "Map Practice Geography & History BK-7"
+          ]
+        },
+        {
+          subject: "ART & CRAFT",
+          titles: [
+            "Art & Craft For You - 7"
+          ]
+        },
+        {
+          subject: "LIFE SKILL",
+          titles: [
+            "Values, Ethics & Life Skills For You - 7"
+          ]
+        },
+        {
+          subject: "EVS",
+          titles: [
+            "Our Environment - 7"
+          ]
+        },
+        {
+          subject: "2nd Language BENGALI",
+          titles: [
+            "Bangla Porichoy - 7",
+            "Bangla Porichoy WB - 7",
+            "Bangla Vyakaran - 7",
+            "Avagir Swarga and Mahesh"
+          ]
+        },
+        {
+          subject: "2nd Language HINDI",
+          titles: [
+            "Manak Hindi Vyakaran Evam Rachna - 7",
+            "Basant - 3",
+            "Bal Mahabharat Katha"
+          ]
+        },
+        {
+          subject: "3rd Language BENGALI",
+          titles: [
+            "Sahitya Katha Bk. III"
+          ]
+        },
+        {
+          subject: "3rd Language HINDI",
+          titles: [
+            "Rim Jhim Text - 3",
+            "Rimjhim Workbook 3"
+          ]
+        }
       ]
     },
     {
-      subject: "MATHEMATICS",
-      titles: [
-        "Mathamatics - 7",
-        "Mathamatics - 7",
-        "Lab Manual (Together with Mathematics) For Std. VII"
-      ]
-    },
-    {
-      subject: "SCIENCE",
-      titles: [
-        "Science Around Us - 7",
-        "Science - 7",
-        "Science Lab Exploration Book - 7"
-      ]
-    },
-    {
-      subject: "G.K",
-      titles: [
-        "Techno's Know & Grow with Derek BK. 7"
-      ]
-    },
-    {
-      subject: "COMPUTER",
-      titles: [
-        "Cyber Apps BK - 7"
-      ]
-    },
-    {
-      subject: "SOCIAL STUDIES",
-      titles: [
-        "OUR HERITAGE -7",
-        "Our Past 7 - History",
-        "Our Environment - Geography",
-        "Social and Political Life 7 - Civics",
-        "Map Practice Geography & History BK-7"
-      ]
-    },
-    {
-      subject: "ART & CRAFT",
-      titles: [
-        "Art & Craft For You - 7"
-      ]
-    },
-    {
-      subject: "LIFE SKILL",
-      titles: [
-        "Values, Ethics & Life Skills For You - 7"
-      ]
-    },
-    {
-      subject: "EVS",
-      titles: [
-        "Our Environment - 7"
-      ]
-    },
-    {
-      subject: "2nd Language BENGALI",
-      titles: [
-        "Bangla Porichoy - 7",
-        "Bangla Porichoy WB - 7",
-        "Bangla Vyakaran - 7",
-        "Avagir Swarga and Mahesh"
-      ]
-    },
-    {
-      subject: "2nd Language HINDI",
-      titles: [
-        "Manak Hindi Vyakaran Evam Rachna - 7",
-        "Basant - 3",
-        "Bal Mahabharat Katha"
-      ]
-    },
-    {
-      subject: "3rd Language BENGALI",
-      titles: [
-        "Sahitya Katha Bk. III"
-      ]
-    },
-    {
-      subject: "3rd Language HINDI",
-      titles: [
-        "Rim Jhim Text - 3",
-        "Rimjhim Workbook 3"
-      
+      class: "CLASS: VIII",
+      books: [
+        {
+          subject: "ENGLISH",
+          titles: [
+            "HIBISCUS Literature Reader Book - 8",
+            "HIBISCUS work Book - 8",
+            "HIBISCUS Course Book - 8",
+            "Grammar For You - 8",
+            "THE HOUND OF BASKERVILLES ( FOR READING SKILL)"
+          ]
+        },
+        {
+          subject: "MATHEMATICS",
+          titles: [
+            "Mathamatics - 8",
+            "Mathamatic - 8",
+            "Lab Manual (Together with Mathematics) For Std. VIII"
+          ]
+        },
+        {
+          subject: "SCIENCE",
+          titles: [
+            "Science Around Us - 8",
+            "Science - 8",
+            "Science Lab Exploration Book - 8"
+          ]
+        },
+        {
+          subject: "G.K",
+          titles: [
+            "Techno's Know & Grow with Derek BK. 8"
+          ]
+        },
+        {
+          subject: "COMPUTER",
+          titles: [
+            "Cyber Apps BK - 8"
+          ]
+        },
+        {
+          subject: "SOCIAL STUDIES",
+          titles: [
+            "OUR HERITAGE -8",
+            "Our Past - Part I and Part II - History",
+            "Resource and Development - Geography",
+            "Social and Political Life - Civics",
+            "Map Practice Geography & History BK-8"
+          ]
+        },
+        {
+          subject: "ART & CRAFT",
+          titles: [
+            "Art & Craft For You - 8"
+          ]
+        },
+        {
+          subject: "LIFE SKILL",
+          titles: [
+            "Values, Ethics & Life Skills For You - 8"
+          ]
+        },
+        {
+          subject: "EVS",
+          titles: [
+            "Our Environment - 8"
+          ]
+        },
+        {
+          subject: "2nd Language BENGALI",
+          titles: [
+            "Bangla Porichoy - 8",
+            "Bangla Porichoy WB - 8",
+            "Bangla Vyakaran - 8",
+            "Chelebela"
+          ]
+        },
+        {
+          subject: "3rd Language HINDI",
+          titles: [
+            "Rim Jhim Text - 4",
+            "Rimjhim Workbook 4"
+          ]
+        },
+        {
+          subject: "2nd Language HINDI",
+          titles: [
+            "Manak Hindi Vyakaran Evam Rachna - 8",
+            "Basant - 3",
+            "Bharat Ek Khoj"
+          ]
+        },
+        {
+          subject: "3rd Language BENGALI",
+          titles: [
+            "Sahitya Katha Part IV"
+          ]
+        }
       ]
     }
-  ]
-},
-{
-  class: "CLASS: VIII",
-  books: [
-    {
-      subject: "ENGLISH",
-      titles: [
-        "HIBISCUS Literature Reader Book - 8",
-        "HIBISCUS work Book - 8",
-        "HIBISCUS Course Book - 8",
-        "Grammar For You - 8",
-        "THE HOUND OF BASKERVILLES ( FOR READING SKILL)"
-      ]
-    },
-    {
-      subject: "MATHEMATICS",
-      titles: [
-        "Mathamatics - 8",
-        "Mathamatic - 8",
-        "Lab Manual (Together with Mathematics) For Std. VIII"
-      ]
-    },
-    {
-      subject: "SCIENCE",
-      titles: [
-        "Science Around Us - 8",
-        "Science - 8",
-        "Science Lab Exploration Book - 8"
-      ]
-    },
-    {
-      subject: "G.K",
-      titles: [
-        "Techno's Know & Grow with Derek BK. 8"
-      ]
-    },
-    {
-      subject: "COMPUTER",
-      titles: [
-        "Cyber Apps BK - 8"
-      ]
-    },
-    {
-      subject: "SOCIAL STUDIES",
-      titles: [
-        "OUR HERITAGE -8",
-        "Our Past - Part I and Part II - History",
-        "Resource and Development - Geography",
-        "Social and Political Life - Civics",
-        "Map Practice Geography & History BK-8"
-      ]
-    },
-    {
-      subject: "ART & CRAFT",
-      titles: [
-        "Art & Craft For You - 8"
-      ]
-    },
-    {
-      subject: "LIFE SKILL",
-      titles: [
-        "Values, Ethics & Life Skills For You - 8"
-      ]
-    },
-    {
-      subject: "EVS",
-      titles: [
-        "Our Environment - 8"
-      ]
-    },
-    {
-      subject: "2nd Language BENGALI",
-      titles: [
-        "Bangla Porichoy - 8",
-        "Bangla Porichoy WB - 8",
-        "Bangla Vyakaran - 8",
-        "Chelebela"
-      ]
-    },
-    {
-      subject: "3rd Language HINDI",
-      titles: [
-        "Rim Jhim Text - 4",
-        "Rimjhim Workbook 4"
-      ]
-    },
-    {
-      subject: "2nd Language HINDI",
-      titles: [
-        "Manak Hindi Vyakaran Evam Rachna - 8",
-        "Basant - 3",
-        "Bharat Ek Khoj"
-      ]
-    },
-    {
-      subject: "3rd Language BENGALI",
-      titles: [
-        "Sahitya Katha Part IV"
-        
-      
-      ]
-    }
-  ]
-}
-
-
-
-
-
-
-
-
   ];
+
   const handleDownload = () => {
     const link = document.createElement("a");
     link.href = pdfUrl;
@@ -524,43 +511,39 @@ const ListOfBooks = () => {
             {bookData.map((cls, index) => (
               <div key={index} className="class-section">
                 <h3 className="class-heading">{cls.class}</h3>
-                <table className="book-table">
-                  <thead>
-                    <tr>
-                      <th>SL. No</th>
-                      <th>Subject</th>
-                      <th>Book Titles</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {cls.books.map((book, i) => (
-                      <tr key={i}>
-                        <td>{i + 1}</td>
-                        <td>{book.subject}</td>
-                        <td>
-                          <ul>
-                            {book.titles.map((title, tIndex) => (
-                              <li key={tIndex}>{title}</li>
-                            ))}
-                          </ul>
-                        </td>
+                <div className="table-wrapper">
+                  <table className="book-table">
+                    <thead>
+                      <tr>
+                        <th>SL. No</th>
+                        <th>Subject</th>
+                        <th>Book Titles</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody>
+                      {cls.books.map((book, i) => (
+                        <tr key={i}>
+                          <td>{i + 1}</td>
+                          <td>{book.subject}</td>
+                          <td>
+                            <ul>
+                              {book.titles.map((title, tIndex) => (
+                                <li key={tIndex}>{title}</li>
+                              ))}
+                            </ul>
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
-
-
-
     </>
   );
 };
 
 export default ListOfBooks;
-
-
-

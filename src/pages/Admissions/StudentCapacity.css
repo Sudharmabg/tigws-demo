@@ -32,22 +32,29 @@
 }
 
 .capacity-title {
-  color: rgb(0, 24, 69);
+  color: #C3AB6B;
   font-size: 24px;
   margin-bottom: 20px;
   font-weight: 600;
   text-align: center;
-  padding-left: 350px;
+}
+
+/* Table Wrapper for Mobile Scroll */
+.table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 20px;
 }
 
 /* ===== Table Styles ===== */
 .student-table {
   width: 100%;
   border-collapse: collapse;
-  margin: 20px auto 0;
+  margin: 0;
   color: #000;
   font-size: 0.95rem;
   text-align: center;
+  min-width: 1000px;
 }
 
 .student-table thead {
@@ -66,6 +73,9 @@
   text-transform: uppercase;
   letter-spacing: 0.5px;
   background-color: #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1;
 }
 
 .student-table tr:nth-child(even) {
@@ -77,15 +87,11 @@
   transition: 0.3s ease;
 }
 
-/* ===== Responsive Design ===== */
-@media (max-width: 768px) {
-  
-
-  .student-table th,
-  .student-table td {
-    font-size: 0.8rem;
-    padding: 8px 5px;
-  }
+.studentlisthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
 }
 
 .listbtn {
@@ -108,15 +114,14 @@
   height: auto;
 }
 
-
 .listbtn.fade-in-cta {
   animation: fadeInCta 0.8s ease-in forwards, floatingCta 3s ease-in-out infinite 0.8s;
 }
 
-.listbtn i{
-    margin-right: 8px;
-
+.listbtn i {
+  margin-right: 8px;
 }
+
 @keyframes fadeInCta {
   from {
     opacity: 0;
@@ -203,36 +208,61 @@
     transform: rotate(180deg);
   }
 }
-.studentlisthead {
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 20px;
-}
 
+/* Mobile Optimizations */
 @media (max-width: 768px) {
   .student-hero-title {
     font-size: 2.5rem;
   }
   
+  .curriculum-section {
+    padding: 40px 15px;
+  }
+  
+  .student-capacity-container {
+    padding: 20px 15px;
+    margin: 0 10px;
+  }
+  
   .studentlisthead {
     flex-direction: column;
     gap: 20px;
+    text-align: center;
+    align-items: stretch;
   }
   
   .capacity-title {
     font-size: 20px;
   }
   
+  .student-table {
+    font-size: 0.8rem;
+    min-width: 1100px;
+  }
+  
   .student-table th,
   .student-table td {
-    font-size: 0.8rem;
     padding: 8px 5px;
+  }
+  
+  .student-table th:first-child,
+  .student-table td:first-child {
+    min-width: 120px;
   }
 }
 
 @media (max-width: 480px) {
   .student-hero-title {
     font-size: 1.8rem;
+  }
+  
+  .curriculum-section {
+    padding: 30px 10px;
+  }
+  
+  .student-capacity-container {
+    padding: 15px 10px;
+    margin: 0 5px;
   }
   
   .capacity-title {
@@ -242,12 +272,46 @@
   .listbtn {
     padding: 8px 20px;
     font-size: 0.9rem;
+    margin-top: 15px;
+  }
+  
+  .student-table {
+    font-size: 0.7rem;
+    min-width: 1000px;
   }
   
   .student-table th,
   .student-table td {
-    font-size: 0.7rem;
     padding: 6px 3px;
+  }
+  
+  .student-table th:first-child,
+  .student-table td:first-child {
+    min-width: 100px;
   }
 }
 
+/* Extra small devices */
+@media (max-width: 360px) {
+  .student-hero-title {
+    font-size: 1.5rem;
+  }
+  
+  .student-capacity-container {
+    padding: 10px 8px;
+    margin: 0 3px;
+  }
+  
+  .capacity-title {
+    font-size: 16px;
+  }
+  
+  .student-table {
+    font-size: 0.65rem;
+  }
+  
+  .student-table th,
+  .student-table td {
+    padding: 5px 2px;
+  }
+}

@@ -47,6 +47,8 @@ const HeaderNav = ({ logoUrl, linkUrl, altText, menuItems }) => {
   // Close menu when clicking on menu items in mobile
   const handleMobileMenuClick = (index) => {
     handleLinkClick(index);
+    // Close all dropdowns when clicking on any menu item
+    setMobileDropdowns({});
     if (isMobile) {
       setTimeout(() => closeMenu(), 300);
     }
@@ -86,10 +88,15 @@ const HeaderNav = ({ logoUrl, linkUrl, altText, menuItems }) => {
   };
 
   const toggleMobileDropdown = (index) => {
-    setMobileDropdowns(prev => ({
-      ...prev,
-      [index]: !prev[index]
-    }));
+    setMobileDropdowns(prev => {
+      // Close all other dropdowns and toggle the current one
+      const newState = {};
+      Object.keys(prev).forEach(key => {
+        newState[key] = false;
+      });
+      newState[index] = !prev[index];
+      return newState;
+    });
   };
 
   return (
@@ -154,7 +161,12 @@ const HeaderNav = ({ logoUrl, linkUrl, altText, menuItems }) => {
                               <Link 
                                 to={dropItem.url} 
                                 className="dropdown-link"
-                                onClick={() => isMobile && closeMenu()}
+                                onClick={() => {
+                                  if (isMobile) {
+                                    setMobileDropdowns({});
+                                    closeMenu();
+                                  }
+                                }}
                               >
                                 {dropItem.label}
                               </Link>
