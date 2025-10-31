@@ -1,0 +1,253 @@
+/* Hero Banner Title */
+.student-hero-title {
+  font-size: 3.2rem;
+  font-weight: 600;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+.student-hero-title .cursor {
+  animation: blink 1s infinite;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Content Section */
+.curriculum-section {
+  padding: 80px 20px;
+}
+
+.student-capacity-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.capacity-title {
+  color: rgb(0, 24, 69);
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+  padding-left: 350px;
+}
+
+/* ===== Table Styles ===== */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px auto 0;
+  color: #000;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.student-table thead {
+  background-color: #f8f9fa;
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid #ccc;
+  padding: 10px 8px;
+  color: #000;
+}
+
+.student-table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background-color: #eee;
+}
+
+.student-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.student-table tr:hover {
+  background-color: #f0f0f0;
+  transition: 0.3s ease;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  
+
+  .student-table th,
+  .student-table td {
+    font-size: 0.8rem;
+    padding: 8px 5px;
+  }
+}
+
+.listbtn {
+  background: white;
+  color: rgb(0, 24, 69);
+  border: 2px solid transparent;
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-shadow: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+  animation: floatingCta 3s ease-in-out infinite;
+  margin-top: 20px;
+  height: auto;
+}
+
+
+.listbtn.fade-in-cta {
+  animation: fadeInCta 0.8s ease-in forwards, floatingCta 3s ease-in-out infinite 0.8s;
+}
+
+.listbtn i{
+    margin-right: 8px;
+
+}
+@keyframes fadeInCta {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.listbtn::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, transparent, rgba(163, 145, 97, 0.5), transparent);
+  border-radius: 10px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.listbtn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.6s ease;
+}
+
+.listbtn:hover {
+  background: linear-gradient(135deg, rgb(163, 145, 97), rgb(183, 165, 117));
+  color: white;
+  transform: scale(1.05) translateY(-2px);
+  box-shadow: 0 8px 25px rgba(163, 145, 97, 0.4);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  border-color: rgba(163, 145, 97, 0.8);
+}
+
+.listbtn:hover::before {
+  opacity: 1;
+  animation: glowingBorder 2s linear infinite;
+}
+
+.listbtn:hover::after {
+  left: 100%;
+}
+
+.listbtn:active {
+  transform: scale(0.98);
+}
+
+.cta-arrow {
+  margin-left: 10px;
+  transform: rotate(-30deg);
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.listbtn:hover .cta-arrow {
+  transform: rotate(0deg);
+}
+
+@keyframes floatingCta {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes glowingBorder {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+}
+.studentlisthead {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .student-hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .studentlisthead {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .capacity-title {
+    font-size: 20px;
+  }
+  
+  .student-table th,
+  .student-table td {
+    font-size: 0.8rem;
+    padding: 8px 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .student-hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .capacity-title {
+    font-size: 18px;
+  }
+  
+  .listbtn {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+  }
+  
+  .student-table th,
+  .student-table td {
+    font-size: 0.7rem;
+    padding: 6px 3px;
+  }
+}
+
